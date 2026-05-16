@@ -22,7 +22,7 @@ const ContactForm = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/contact",
+        "https://contact-form-mern-yits.onrender.com/api/contact",
         formData
       );
 
